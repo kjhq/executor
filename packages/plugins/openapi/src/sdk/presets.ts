@@ -140,6 +140,10 @@ const openApiOnlyPresets: readonly OpenApiPreset[] = [
     url: "https://exa.ai/docs/exa-spec.yaml",
     icon: "https://integrations.sh/logo/exa.ai",
     featured: true,
+    // Exa's docs spec declares GET /v0/teams/me, but the live endpoint is
+    // /websets/v0/teams/me — the declared path returns 404 and poisons the
+    // health-check candidate ranking. Drop it until Exa fixes the spec.
+    specOverrides: [{ op: "remove", path: "/paths/~1v0~1teams~1me" }],
   },
   {
     id: "exa-websets",
