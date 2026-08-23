@@ -102,6 +102,14 @@ const openApiOnlyPresets: readonly OpenApiPreset[] = [
     featured: true,
   },
   {
+    id: "supabase",
+    name: "Supabase",
+    summary: "Projects, organizations, databases, auth, and storage management.",
+    url: "https://api.supabase.com/api/v1-json",
+    icon: "https://integrations.sh/logo/supabase.com",
+    featured: true,
+  },
+  {
     id: "openai",
     name: "OpenAI",
     summary: "Models, files, responses, and fine-tuning.",
@@ -129,7 +137,7 @@ const openApiOnlyPresets: readonly OpenApiPreset[] = [
     id: "exa",
     name: "Exa",
     summary: "Web search, similar links, content retrieval, and answers.",
-    url: "https://raw.githubusercontent.com/exa-labs/openapi-spec/refs/heads/master/exa-openapi-spec.yaml",
+    url: "https://exa.ai/docs/exa-spec.yaml",
     icon: "https://integrations.sh/logo/exa.ai",
     featured: true,
   },

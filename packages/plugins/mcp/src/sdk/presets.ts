@@ -69,6 +69,15 @@ export const mcpPresets: readonly McpPreset[] = [
     featured: true,
   },
   {
+    id: "brightdata",
+    name: "Bright Data",
+    summary: "Web search, scraping, structured data extraction, and browser automation via MCP.",
+    url: "https://mcp.brightdata.com/mcp",
+    endpoint: "https://mcp.brightdata.com/mcp",
+    icon: "https://integrations.sh/logo/brightdata.com",
+    featured: true,
+  },
+  {
     id: "firecrawl",
     name: "Firecrawl",
     summary: "Crawl and scrape websites into structured data.",
@@ -84,6 +93,15 @@ export const mcpPresets: readonly McpPreset[] = [
     url: "https://mcp.neon.tech/mcp",
     endpoint: "https://mcp.neon.tech/mcp",
     icon: "https://integrations.sh/logo/neon.tech",
+    featured: true,
+  },
+  {
+    id: "supabase",
+    name: "Supabase",
+    summary: "Postgres, auth, storage, edge functions, and project management via MCP.",
+    url: "https://mcp.supabase.com/mcp",
+    endpoint: "https://mcp.supabase.com/mcp",
+    icon: "https://integrations.sh/logo/supabase.com",
     featured: true,
   },
   {
@@ -150,5 +168,15 @@ export const mcpPresets: readonly McpPreset[] = [
     transport: "stdio",
     command: "npx",
     args: ["-y", "chrome-devtools-mcp@latest"],
+  },
+  {
+    id: "firebase",
+    name: "Firebase",
+    summary: "Manage projects, Auth, Firestore, rules, and deploys via the Firebase CLI.",
+    icon: "https://integrations.sh/logo/firebase.google.com",
+    featured: true,
+    transport: "stdio",
+    command: "npx",
+    args: ["-y", "firebase-tools@latest", "mcp"],
   },
 ];
